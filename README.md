@@ -2,7 +2,7 @@
 
 # Hi, I'm Anushka 👋
 
-### Data Science • Machine Learning • SQL • Business Intelligence • Generative AI
+### Data Science • Applied AI • Data Analytics • Business Analysis
 
 <a href="https://anushka-portfolia.netlify.app/">
   <img src="https://img.shields.io/badge/Portfolio-Visit%20my%20website-8A2BE2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
@@ -21,7 +21,7 @@
 
 ## About me
 
-I am an aspiring **Data Scientist and Machine Learning professional** who enjoys turning raw data into practical insights, predictive models, dashboards, and intelligent applications.
+I am an aspiring data professional who enjoys turning raw data into practical insights, predictive models, dashboards, and intelligent applications. I am interested in **Data Science, AI Engineering, Data Analyst, and Business Analyst** opportunities.
 
 My project portfolio demonstrates hands-on experience across:
 
@@ -37,7 +37,7 @@ I am especially interested in opportunities where I can combine analytical think
 ## What I bring to a team
 
 - **Business-focused analysis:** translating datasets into clear findings and recommendations
-- **End-to-end project ownership:** from data preparation and modeling to interpretation and presentation
+- **Hands-on project work:** spanning data preparation, analysis, modeling, and presentation
 - **Practical machine learning:** building models for real-world prediction and decision support
 - **Communication:** presenting technical results through dashboards, documentation, and visualizations
 - **Continuous learning:** exploring modern AI, RAG systems, and applied analytics
@@ -60,7 +60,7 @@ I am especially interested in opportunities where I can combine analytical think
 | [Electric Vehicle Purchase Prediction](https://github.com/anushka3690/Predicting-Electric-Vehicle-Purchases) | Classification modeling to understand and predict electric-vehicle purchase behavior. |
 | [Smartphone Addiction Prediction](https://github.com/anushka3690/Predicting-Smartphone-Addiction) | Data-driven prediction of smartphone addiction patterns from behavioral and demographic information. |
 | [F1 Pit Stop Prediction](https://github.com/anushka3690/Predicting-F1-Pit-Stops) | Predictive modeling applied to Formula 1 race and pit-stop data. |
-| [Loan Payback Prediction](https://github.com/anushka3690/Predicting-Loan-Payback) | Classification of loan repayment outcomes to support lending decisions. |
+| [Loan Payback Prediction](https://github.com/anushka3690/Predicting-loan-payback) | Kaggle-style loan repayment prediction brief evaluated with ROC-AUC. |
 | [Road Accident Risk Prediction](https://github.com/anushka3690/Predicting-Road-Accident-Risk) | Kaggle-based machine learning project focused on predicting accident risk. |
 | [Insurance Premium Regression](https://github.com/anushka3690/Regression-for-Insurance-Premiums) | Regression modeling evaluated with RMSLE to estimate insurance premiums. |
 | [Bank Dataset Classification](https://github.com/anushka3690/Binary-Classification-with-Bank-Dataset) | Binary classification project based on a Kaggle bank marketing dataset. |
@@ -70,7 +70,6 @@ I am especially interested in opportunities where I can combine analytical think
 
 | Project | What it demonstrates |
 | --- | --- |
-| [Email Marketing Analysis](https://github.com/anushka3690/Email_marketing) | Behavioral analysis to predict email opens and link clicks. |
 | [Email Marketing Dashboard](https://github.com/anushka3690/Email-Marketing-Dashboard) | Dashboard-driven analysis of campaign performance and engagement opportunities. |
 | [Credit Card Financial Dashboard](https://github.com/anushka3690/Credit_Card_Financial_Dashboard) | Power BI dashboard for exploring credit-card financial performance and trends. |
 | [SQL Retail Sales Project](https://github.com/anushka3690/SQL-Retail-Sales-Project) | PostgreSQL analysis of retail data, business questions, and actionable solutions. |
@@ -89,12 +88,15 @@ I am especially interested in opportunities where I can combine analytical think
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
 ![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
 ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=chainlink&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
 
 ### Visualization & tools
 
 ![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
+![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 ![Kaggle](https://img.shields.io/badge/Kaggle-20BEFF?style=flat-square&logo=kaggle&logoColor=white)
@@ -108,9 +110,9 @@ I am especially interested in opportunities where I can combine analytical think
 
 ## Open to opportunities
 
-I am open to connecting with recruiters, data teams, analytics professionals, and collaborators working on meaningful data and AI problems.
+I am open to connecting with recruiters and teams hiring for data science, applied AI, data analytics, and business analysis roles.
 
-If you are reviewing my profile, explore my [portfolio website](https://anushka-portfolia.netlify.app/), connect with me on [LinkedIn](https://www.linkedin.com/in/anushka-kumari-a42198235/), or start with the **Featured projects** section above. Each project links directly to its repository, notebooks, analysis, and implementation details.
+If you are reviewing my profile, explore my [portfolio website](https://anushka-portfolia.netlify.app/), connect with me on [LinkedIn](https://www.linkedin.com/in/anushka-kumari-a42198235/), or start with the **Featured projects** section above. Each project card links to its repository so you can review the notebooks, analysis, and implementation artifacts available for that project.
 
 ## Let's connect
 
